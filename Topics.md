@@ -21,6 +21,14 @@ This project implements a LoRa scanner, i.e., a passive packet sniffer, based on
 **Interested**
 * \<your name\>
 
+## Watering System
+
+Build a watering system for plants. The idea is to have a sensor for humidity and temperature in the ground near the plants. Additionally, you could use weather data for information gathering. You could use this information, so you know when to water the plants. In this case, you could activate a water pump to water the plants. Results should be prsented on a web site in near real-time.
+
+**Interested**
+* \<your name\>
+
+
 ## Scalable processing of BGP data
 BGP dumps are a cornerstone to monitor Internet backbone routing. In this project, you design and implement a highly scalable solution that is able to process offline dumps of all public route collectors in parallel. Based on your solution, you analyse real BGP data to gain a better understanding of the current Internet backbone routing. Your solution should extend `bgpreader`, which is part of [BGPStream](https://bgpstream.caida.org/). If you are interested in scalable data processing, this is your topic.
 
