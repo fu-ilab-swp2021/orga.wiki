@@ -1,3 +1,5 @@
+**Please, choose at least one topic.**
+
 # Topics
 
 ## \<Your Topic\>
