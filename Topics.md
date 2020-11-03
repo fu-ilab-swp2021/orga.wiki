@@ -24,10 +24,11 @@ This project implements a LoRa scanner, i.e., a passive packet sniffer, based on
 
 ## Watering System
 
-Build a watering system for plants. The idea is to have a sensor for humidity and temperature in the ground near the plants. Additionally, you could use weather data for information gathering. You could use this information, so you know when to water the plants. In this case, you could activate a water pump to water the plants. Results should be prsented on a web site in near real-time.
+Build a watering system for plants. The idea is to have a sensor for humidity and temperature in the ground near the plants. Additionally, you could use weather data for information gathering. You could use this information, so you know when to water the plants. In this case, you could activate a water pump to water the plants. Results should be presented on a web site in near real-time.
 
 **Interested**
 * Fabrizio Kuruc
+* David Morales Chinchilla
 
 
 ## Scalable processing of BGP data
@@ -36,6 +37,7 @@ BGP dumps are a cornerstone to monitor Internet backbone routing. In this projec
 **Interested**
 * Felix Sekul
 * Sebastian Kulich
+* David Morales Chinchilla
 * \<your name\>
 
 ## Monitoring the Resource Public Key Infrastructure (RPKI)
