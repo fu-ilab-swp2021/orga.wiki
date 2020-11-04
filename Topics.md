@@ -30,6 +30,7 @@ Build a watering system for plants. The idea is to have a sensor for humidity an
 **Interested**
 * Fabrizio Kuruc
 * David Morales Chinchilla
+* Lilly Guo
 
 
 ## Scalable processing of BGP data
