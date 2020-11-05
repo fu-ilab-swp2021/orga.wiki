@@ -9,6 +9,17 @@
 **Interested**
 * \<your name\>
 
+## Katastrophenschutz-Versorgungsplatzsystem
+Dieses Projekt könnte in Zusammenarbeit mit der Katastrophenschutz-Einheit der Johanniter-Unfall-Hilfe ein System entstehen lassen, das in Zukunft für tatsächliche Einsätze verwendet werden würde. Die Katastrophenschutz-Einheit der Johanniter-Unfall-Hilfe wird bei größeren Einsatzlagen dazugerufen, um die Feuerwehr bei der Behandlung von Patienten zu unterstützen. Die muss nicht umbedingt eine Einsatzlage mit Schwerverletzten sein, sondern kann auch wie bei dem Stromausfall in Neuköln der Fall sein. Dazu wird ein sogenannter Versorgungsplatz eingerichtet, welcher wiederum aus einem Sortierzelt, drei Behandlungszelten und einem Einsatzleitwagen besteht. Patienten werden im Sortierzelt aufgenommen und kategorisiert. Anschließend werden sie einem Behandlungszelt zugewiesen und dorthin begleitet. Alle Informationen bezüglich welche Personen behandelt werden, welche Maßnahmen ergriffen werden müssen und wie viele Behandlungsplätze belegt sind, müssen im Einsatzleitwagen zusammengetragen werden. Zudem sollten Behandlungszelte vorab informiert werden, wenn gleich ein Patient vom Sortierzelt eintrifft. Bislang werden diese Informationen über physikalische Zettel ausgetauscht, die ein Läufer zwischen den Standorten hin und her reicht. Dieses Projekt zielt darauf ab, eine digitale Alternative dazu zu konzipieren und anschließend mit der Umsetzung zu beginnen. 
+
+<details>
+  <summary>Weitere Details bezüglich der Umsetzung</summary>
+	Der Plan wäre, dass eine gecachte Webseite auf einem Mobiltelefon angezeigt wird und über den Mirkophonausgang mit einem IoTDevice (zum Beispiel einem UWB-Sender) kommuniziert. Der UWB-Sender würde  die Daten an in der Umgebung befindliche RaspberryPi's übertragen, die ebenfalls mit einem UWB-Modul ausgestattet sind. Die RaspberryPi's könnten dann im Behandlungszelt und im Einsatzleitwagen auf großen Monitoren eine übersichtliche Darstellung der Informationen ermöglichen. Weitere Vorschläge für andere Umsetzungen sind aber gern gesehen. Bei der Übertragung ist der Datenschutz von den Informationen ein ganz wichtiger Punkt, der zuberücksichtigen ist. Ein sehr umfassendes Thema also, das aber sehr viele Bereich abdeckt und von großem Nutzen sein könnte.
+</details>
+
+**Interested**
+* Justus Purat
+
 ## Corona Warn-App Scanner
 This project designs and implements a scanner that explores the deployment of the Corona Warn-App based on a privacy-friendly IoT device. Part of this project is a scanner running RIOT and a web server that collects and presents the results of one or multiple scanners. The results should show how many Warn-Apps have been measured with respect to time and location. You may also want to measure approximative distances between the apps. In addition to a detailed presentation of results on a web page, you may also want to think about immediate visualization options of results to the user of the scanner. Furthermore, in case of multiple scanners in vicinity, the scanners should be able to exchange the measured data.
 
@@ -17,6 +28,7 @@ This project designs and implements a scanner that explores the deployment of th
 * Wael Amayri
 * Alexander Gröttrup
 * Emil Merle
+* Justus Purat
 
 ## LoRa Scanner
 This project implements a LoRa scanner, i.e., a passive packet sniffer, based on a low-end IoT device running RIOT. You basically conduct a reproducibility study of [https://doi.org/10.1145/3431832.3431835](https://doi.org/10.1145/3431832.3431835) but on a different class of hardware to make monitoring cheap and easy. The collected results should be made available via a web page. Furthermore, in case of multiple scanners in vicinity, the scanners should be able to exchange the measured data.
