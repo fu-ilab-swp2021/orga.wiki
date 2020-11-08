@@ -39,6 +39,7 @@ This project implements a LoRa scanner, i.e., a passive packet sniffer, based on
 * Alexander Gröttrup
 * Emil Merle
 * Cedric Ressler
+* Jakob Bork
 
 ## Watering System
 
@@ -59,6 +60,7 @@ BGP dumps are a cornerstone to monitor Internet backbone routing. In this projec
 * Sebastian Kulich
 * David Morales Chinchilla
 * Alexander Gröttrup
+* Jakob Bork
 
 ## Monitoring the Resource Public Key Infrastructure (RPKI)
 
@@ -68,6 +70,7 @@ If you are interested in this topic, you will work on backend technologies or fr
 
 **Interested**
 * Alexander Gröttrup
+* Jakob Bork
 
 ## Predictive Maintenance with IoT devices
 Attaching small IoT devices/sensors onto machines which measure vibration, temperature, etc. Something similar to this: [VibConnect Fraunhofer](https://www.lbf.fraunhofer.de/de/projekte-produkte/iot-sensor-technology-de.html). The idea in the project would be to combine the measurements of some sensors at a central unit (over the internet or locally) and for example visualize the data through a Web Interface. As it would be difficult to visit real production sites, the sensors could be attached at devices at home, for example the coffee machine while pouring a cup. Real world application aim in predicting the failure of a machine in a near future, e.g. based on some anomally in the measured data. This part would be out of scope. Happy for ideas/suggestions if this fits into this course and/or how to adjust the aim/scope of the project accordingly and if this seems affordable, as on a first glance some sensors are quite expensive. But maybe something similar can be constructed with other sensors. Basically the watering system project described above would be similiar to this one.
