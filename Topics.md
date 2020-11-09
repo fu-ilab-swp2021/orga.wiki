@@ -31,7 +31,7 @@ This project designs and implements a scanner that explores the deployment of th
 * Justus Purat
 * Lino Steinhau
 * Cedric Ressler
-* Eleftheria Papageorgiou
+
 
 ## LoRa Scanner
 This project implements a LoRa scanner, i.e., a passive packet sniffer, based on a low-end IoT device running RIOT. You basically conduct a reproducibility study of [https://doi.org/10.1145/3431832.3431835](https://doi.org/10.1145/3431832.3431835) but on a different class of hardware to make monitoring cheap and easy. The collected results should be made available via a web page. Furthermore, in case of multiple scanners in vicinity, the scanners should be able to exchange the measured data.
@@ -80,6 +80,6 @@ Attaching small IoT devices/sensors onto machines which measure vibration, tempe
 **Interested**
 * Fabrizio Kuruc
 * Lino Steinhau
-* Eleftheria Papageorgiou
+
 
 
