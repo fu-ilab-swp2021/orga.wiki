@@ -20,6 +20,10 @@ Dieses Projekt könnte in Zusammenarbeit mit der Katastrophenschutz-Einheit der 
 
 **Interested**
 * Justus Purat
+* Karl Skomski
+* Corin Baurmann
+* Tim Kluge
+* Jonas Weber
 
 ## Corona Warn-App Scanner
 This project designs and implements a scanner that explores the deployment of the Corona Warn-App based on a privacy-friendly IoT device. Part of this project is a scanner running RIOT and a web server that collects and presents the results of one or multiple scanners. The results should show how many Warn-Apps have been measured with respect to time and location. You may also want to measure approximative distances between the apps. In addition to a detailed presentation of results on a web page, you may also want to think about immediate visualization options of results to the user of the scanner. Furthermore, in case of multiple scanners in vicinity, the scanners should be able to exchange the measured data.
@@ -90,8 +94,4 @@ Coronabedingt ist es heutzutage wichtig, die Personenanzahl in Räumen zu beschr
 Ein festinstalliertes IoT-Gerät pro Raum nutzt verfügbare drahtlose Protokolle wie z.b. Bluetooth oder WLAN, um die Anzahl der Personen im Raum in Echtzeit zu erfassen. Die gesammelten Informationen sind über diverse Endgeräte abrufbar, z.B. über fest installierte Monitore. Personen könnten auch individuell über ihre mobilen Endgeräte benachrichtigt werden. Die festinstallierten IoT-Geräte kommunizieren über ein geeignetes Protokoll mit einer zentralen Instanz.
 
 **Interested**
-* Karl Skomski
-* Corin Baurmann
-* Tim Kluge
-* Jonas Weber
 * Lino Steinhau
