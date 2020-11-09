@@ -94,3 +94,4 @@ Ein festinstalliertes IoT-Gerät pro Raum nutzt verfügbare drahtlose Protokolle
 * Corin Baurmann
 * Tim Kluge
 * Jonas Weber
+* Lino Steinhau
