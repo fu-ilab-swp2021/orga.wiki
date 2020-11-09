@@ -80,6 +80,7 @@ Attaching small IoT devices/sensors onto machines which measure vibration, tempe
 **Interested**
 * Fabrizio Kuruc
 * Lino Steinhau
+* Eleftheria Papageorgiou
 
 
 
