@@ -9,15 +9,6 @@
 **Interested**
 * \<your name\>
 
-## Raumbasiertes Personen-Zähl-System
-Coronabedingt ist es heutzutage wichtig, die Personenanzahl in Räumen zu beschränken und über die Anzahl von Personen in einem Raum Bescheid zu wissen, gegebenenfalls Überschreitungen der maximalen Anzahl bzw. maximalen Aufenthaltsdauer festzustellen und darüber zu informieren.
-Ein festinstalliertes IoT-Gerät pro Raum nutzt verfügbare drahtlose Protokolle wie z.b. Bluetooth oder WLAN, um die Anzahl der Personen im Raum in Echtzeit zu erfassen. Die gesammelten Informationen sind über diverse Endgeräte abrufbar, z.B. über fest installierte Monitore. Personen könnten auch individuell über ihre mobilen Endgeräte benachrichtigt werden. Die festinstallierten IoT-Geräte kommunizieren über ein geeignetes Protokoll mit einer zentralen Instanz.
-
-**Interested**
-* Karl Skomski
-* Corin Baurmann
-* Tim Kluge
-* Jonas Weber
 
 ## Katastrophenschutz-Versorgungsplatzsystem
 Dieses Projekt könnte in Zusammenarbeit mit der Katastrophenschutz-Einheit der Johanniter-Unfall-Hilfe ein System entstehen lassen, das in Zukunft für tatsächliche Einsätze verwendet werden würde. Die Katastrophenschutz-Einheit der Johanniter-Unfall-Hilfe wird bei größeren Einsatzlagen dazugerufen, um die Feuerwehr bei der Behandlung von Patienten zu unterstützen. Die muss nicht umbedingt eine Einsatzlage mit Schwerverletzten sein, sondern kann auch wie bei dem Stromausfall in Neuköln der Fall sein. Dazu wird ein sogenannter Versorgungsplatz eingerichtet, welcher wiederum aus einem Sortierzelt, drei Behandlungszelten und einem Einsatzleitwagen besteht. Patienten werden im Sortierzelt aufgenommen und kategorisiert. Anschließend werden sie einem Behandlungszelt zugewiesen und dorthin begleitet. Alle Informationen bezüglich welche Personen behandelt werden, welche Maßnahmen ergriffen werden müssen und wie viele Behandlungsplätze belegt sind, müssen im Einsatzleitwagen zusammengetragen werden. Zudem sollten Behandlungszelte vorab informiert werden, wenn gleich ein Patient vom Sortierzelt eintrifft. Bislang werden diese Informationen über physikalische Zettel ausgetauscht, die ein Läufer zwischen den Standorten hin und her reicht. Dieses Projekt zielt darauf ab, eine digitale Alternative dazu zu konzipieren und anschließend mit der Umsetzung zu beginnen. 
@@ -93,4 +84,12 @@ Attaching small IoT devices/sensors onto machines which measure vibration, tempe
 * Eleftheria Papageorgiou
 
 
+## Raumbasiertes Personen-Zähl-System
+Coronabedingt ist es heutzutage wichtig, die Personenanzahl in Räumen zu beschränken und über die Anzahl von Personen in einem Raum Bescheid zu wissen, gegebenenfalls Überschreitungen der maximalen Anzahl bzw. maximalen Aufenthaltsdauer festzustellen und darüber zu informieren.
+Ein festinstalliertes IoT-Gerät pro Raum nutzt verfügbare drahtlose Protokolle wie z.b. Bluetooth oder WLAN, um die Anzahl der Personen im Raum in Echtzeit zu erfassen. Die gesammelten Informationen sind über diverse Endgeräte abrufbar, z.B. über fest installierte Monitore. Personen könnten auch individuell über ihre mobilen Endgeräte benachrichtigt werden. Die festinstallierten IoT-Geräte kommunizieren über ein geeignetes Protokoll mit einer zentralen Instanz.
 
+**Interested**
+* Karl Skomski
+* Corin Baurmann
+* Tim Kluge
+* Jonas Weber
