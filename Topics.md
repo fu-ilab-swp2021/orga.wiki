@@ -57,6 +57,7 @@ Build a watering system for plants. The idea is to have a sensor for humidity an
 * Lilly Guo
 * Lino Steinhau
 * Eleftheria Papageorgiou
+* Gabriela Villamarin
 
 
 ## Scalable processing of BGP data
