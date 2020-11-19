@@ -10,8 +10,9 @@
 * \<your name\>
 
 
-## Katastrophenschutz-Versorgungsplatzsystem (https://github.com/fu-ilab-swp2021/SWP_IoT_MANVnet/)
+## Katastrophenschutz-Versorgungsplatzsystem 
 
+https://github.com/fu-ilab-swp2021/SWP_IoT_MANVnet/
 
 Dieses Projekt könnte in Zusammenarbeit mit der Katastrophenschutz-Einheit der Johanniter-Unfall-Hilfe ein System entstehen lassen, das in Zukunft für tatsächliche Einsätze verwendet werden würde. Die Katastrophenschutz-Einheit der Johanniter-Unfall-Hilfe wird bei größeren Einsatzlagen dazugerufen, um die Feuerwehr bei der Behandlung von Patienten zu unterstützen. Die muss nicht umbedingt eine Einsatzlage mit Schwerverletzten sein, sondern kann auch wie bei dem Stromausfall in Neuköln der Fall sein. Dazu wird ein sogenannter Versorgungsplatz eingerichtet, welcher wiederum aus einem Sortierzelt, drei Behandlungszelten und einem Einsatzleitwagen besteht. Patienten werden im Sortierzelt aufgenommen und kategorisiert. Anschließend werden sie einem Behandlungszelt zugewiesen und dorthin begleitet. Alle Informationen bezüglich welche Personen behandelt werden, welche Maßnahmen ergriffen werden müssen und wie viele Behandlungsplätze belegt sind, müssen im Einsatzleitwagen zusammengetragen werden. Zudem sollten Behandlungszelte vorab informiert werden, wenn gleich ein Patient vom Sortierzelt eintrifft. Bislang werden diese Informationen über physikalische Zettel ausgetauscht, die ein Läufer zwischen den Standorten hin und her reicht. Dieses Projekt zielt darauf ab, eine digitale Alternative dazu zu konzipieren und anschließend mit der Umsetzung zu beginnen. 
 
